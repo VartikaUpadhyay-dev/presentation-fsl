@@ -1,0 +1,296 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  
+  <!-- SEO Meta Tags -->
+  <title>Premium Modern Design System — Glassmorphic & Interactive Experiences</title>
+  <meta name="description" content="Experience high-fidelity web design featuring deep glassmorphism, fluid layouts, custom HSL color systems, and state-of-the-art 3D tilt animations.">
+  <meta name="keywords" content="web design, glassmorphism, responsive grid, portfolio template, HSL color theme, 3D tilt animation">
+  <meta name="author" content="Antigravity">
+  
+  <!-- Import Google Fonts -->
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700&family=Outfit:wght@400;500;700;800&display=swap" rel="stylesheet">
+  
+  <!-- Main Stylesheet -->
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Floating Glow Blobs for Premium Ambience -->
+  <div class="glow-blob" style="top: 15%; left: 10%;"></div>
+  <div class="glow-blob-2" style="top: 55%; right: 5%;"></div>
+  <div class="glow-blob" style="top: 75%; left: 8%;"></div>
+
+  <!-- Floating Navigation Header -->
+  <header id="header">
+    <div class="container nav-wrapper">
+      <a href="#home" class="logo" id="logo-link">
+        <span class="logo-icon"></span>AESTHETIC
+      </a>
+      <button class="nav-toggle" id="nav-toggle" aria-label="Toggle Navigation menu">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+      <nav>
+        <ul class="nav-links" id="nav-links">
+          <li><a href="#home" class="nav-item active">Home</a></li>
+          <li><a href="#features" class="nav-item">Features</a></li>
+          <li><a href="#sandbox" class="nav-item">Sandbox</a></li>
+          <li><a href="#contact" class="nav-item">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <!-- Hero Section -->
+    <section class="hero-section" id="home">
+      <div class="container hero-grid">
+        <div class="hero-content">
+          <h1>Crafting <span class="gradient-text">Premium</span> Digital Masterpieces</h1>
+          <p>A showcase of modern glassmorphic aesthetics, responsive grid structures, customized HSL color systems, and state-of-the-art interactive micro-animations.</p>
+          <div class="hero-actions">
+            <a href="#features" class="btn btn-primary" id="hero-cta-explore">Explore Designs</a>
+            <a href="#sandbox" class="btn btn-secondary" id="hero-cta-sandbox">Try Sandbox</a>
+          </div>
+        </div>
+        
+        <div class="card-showcase">
+          <!-- 3D Interactive Card Component -->
+          <div class="interactive-card glass-card" id="hero-tilt-card">
+            <div class="card-glow"></div>
+            <div>
+              <span style="font-size: 11px; text-transform: uppercase; color: hsl(var(--accent-primary-bright)); font-weight: 700; letter-spacing: 0.25em;">SYSTEM 01</span>
+              <h3 style="font-size: 26px; margin-top: 12px; font-weight: 500; line-height: 1.2;">Glassmorphic Interface</h3>
+            </div>
+            <p style="font-size: 13px; color: hsl(var(--text-secondary)); margin-top: 16px;">Hover or tap this card to witness depth calculations, ambient lighting reflections, and smooth 3D tilt tracking.</p>
+            <div class="card-footer">
+              <span style="font-size: 12px; color: hsl(var(--text-secondary)); font-weight: 600; text-transform: uppercase; letter-spacing: 0.05em;">Interactive Demo</span>
+              <span class="card-arrow">→</span>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Features Section -->
+    <section class="features-section section-padding" id="features">
+      <div class="container">
+        <div class="section-header text-center">
+          <h2>High-Fidelity <span class="gradient-text">Aesthetic Features</span></h2>
+          <p>Engineered using professional-grade modern standards to deliver immersive user interfaces with flawless interaction metrics.</p>
+        </div>
+        
+        <div class="features-grid">
+          <!-- Feature 1: Glassmorphism -->
+          <div class="feature-card glass-card" id="feature-1">
+            <div class="card-glow"></div>
+            <div class="feature-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M2.25 15a4.5 4.5 0 004.5 4.5H18a3.75 3.75 0 001.332-7.257 3 3 0 10-3.758-3.848 5.25 5.25 0 00-10.233 2.33A4.502 4.502 0 002.25 15z" />
+              </svg>
+            </div>
+            <h3>Glassmorphic Overlay</h3>
+            <p>Utilizes ultra-precise background filter blurring paired with high-transparency overlay borders to achieve premium dimensional layering.</p>
+          </div>
+
+          <!-- Feature 2: Scroll Interactions -->
+          <div class="feature-card glass-card secondary" id="feature-2">
+            <div class="card-glow emerald"></div>
+            <div class="feature-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 01-5.84 7.38v-4.8m5.84-2.58a14.98 14.98 0 006.16-12.12A14.98 14.98 0 009.64 8.38a14.98 14.98 0 00-3.08 10.99 15.12 15.12 0 014.25-4.59z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15.59 14.37a6 6 0 00-5.84-7.38v4.8m5.84 2.58a14.98 14.98 0 01-6.16-12.12A14.98 14.98 0 0114.36 8.38a14.98 14.98 0 013.08 10.99 15.12 15.12 0 00-4.25-4.59z" />
+              </svg>
+            </div>
+            <h3>Fluid Fluidity</h3>
+            <p>Employs customized scroll-spy algorithms to dynamically synchronize and light up navigation headers as you traverse content blocks.</p>
+          </div>
+
+          <!-- Feature 3: Responsive Grid -->
+          <div class="feature-card glass-card" id="feature-3">
+            <div class="card-glow"></div>
+            <div class="feature-icon-wrapper">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M3.75 3.75v16.5h16.5V3.75H3.75zm1.5 1.5h13.5v13.5H5.25V5.25zm3 3h7.5v7.5H8.25V8.25z" />
+              </svg>
+            </div>
+            <h3>CSS Grid Control</h3>
+            <p>Designed using robust, highly adaptive grids that smoothly adjust layouts across desktop, tablet, and mobile screens without breaking aesthetics.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Sandbox Section -->
+    <section class="sandbox-section section-padding" id="sandbox">
+      <div class="container sandbox-container">
+        
+        <!-- Controls Side -->
+        <div class="sandbox-controls">
+          <h2>Interactive <span class="gradient-text">Design Sandbox</span></h2>
+          <p style="margin-bottom: 30px;">Directly manipulate CSS design parameters in real-time to witness the extreme reactivity of our modular styling engine.</p>
+          
+          <!-- Color Switcher -->
+          <div class="control-group">
+            <div class="control-label">
+              <span>Accent Color Palette</span>
+              <span id="theme-value" style="color: hsl(var(--accent-primary-bright))">Neon Gold</span>
+            </div>
+            <div class="theme-selector">
+              <button class="theme-btn active" id="theme-gold-btn" data-theme="gold">Neon Gold</button>
+              <button class="theme-btn" id="theme-emerald-btn" data-theme="emerald">Emerald</button>
+            </div>
+          </div>
+
+          <!-- Glow Intensity Slider -->
+          <div class="control-group">
+            <div class="control-label">
+              <span>Glow Intensity</span>
+              <span id="glow-value">1.0x</span>
+            </div>
+            <input type="range" id="glow-slider" min="0" max="2" step="0.1" value="1">
+          </div>
+
+          <!-- Blur Amount Slider -->
+          <div class="control-group">
+            <div class="control-label">
+              <span>Glass Blur Radius</span>
+              <span id="blur-value">20px</span>
+            </div>
+            <input type="range" id="blur-slider" min="0" max="40" step="1" value="20">
+          </div>
+        </div>
+
+        <!-- Preview Side -->
+        <div class="sandbox-preview">
+          <div class="sandbox-demo-card glass-card" id="sandbox-card">
+            <div class="card-glow" id="sandbox-card-glow"></div>
+            <div class="sandbox-sphere" id="sandbox-sphere"></div>
+            <div>
+              <h3 id="sandbox-title" style="font-size: 24px; margin-bottom: 8px;">Active Preview</h3>
+              <p style="font-size: 14px;">The ambient glow, blur, and color properties of this container reflect your slider adjustments immediately.</p>
+            </div>
+          </div>
+        </div>
+
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section class="contact-section section-padding" id="contact">
+      <div class="container contact-grid">
+        <!-- Text details -->
+        <div class="contact-info">
+          <h2>Connect <span class="gradient-text">With Us</span></h2>
+          <p>Have questions about integrating premium design systems into your production applications? Our engineers are here to guide you.</p>
+          
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width: 20px; height: 20px;">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M21.75 6.75v10.5a2.25 2.25 0 01-2.25 2.25H4.5a2.25 2.25 0 01-2.25-2.25V6.75m19.5 0A2.25 2.25 0 0019.5 4.5H4.5a2.25 2.25 0 00-2.25 2.25m19.5 0v.243a2.25 2.25 0 01-1.07 1.916l-7.5 4.615a2.25 2.25 0 01-2.36 0L3.32 8.91a2.25 2.25 0 01-1.07-1.916V6.75" />
+              </svg>
+            </div>
+            <div>
+              <h4>Email Support</h4>
+              <p>design@aesthetic-system.io</p>
+            </div>
+          </div>
+
+          <div class="info-item">
+            <div class="info-icon">
+              <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width: 20px; height: 20px;">
+                <path stroke-linecap="round" stroke-linejoin="round" d="M15 10.5a3 3 0 11-6 0 3 3 0 016 0z" />
+                <path stroke-linecap="round" stroke-linejoin="round" d="M19.5 10.5c0 7.142-7.5 11.25-7.5 11.25S4.5 17.642 4.5 10.5a7.5 7.5 0 1115 0z" />
+              </svg>
+            </div>
+            <div>
+              <h4>Headquarters</h4>
+              <p>Creative Core, Design District, San Francisco, CA</p>
+            </div>
+          </div>
+        </div>
+
+        <!-- Form fields -->
+        <form class="contact-form glass-card" id="contact-form" onsubmit="event.preventDefault();">
+          <div class="card-glow"></div>
+          
+          <div class="form-group">
+            <label for="form-name">Your Name</label>
+            <input type="text" class="form-control" id="form-name" placeholder="John Doe" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-email">Your Email</label>
+            <input type="email" class="form-control" id="form-email" placeholder="john@example.com" required>
+          </div>
+
+          <div class="form-group">
+            <label for="form-msg">Message</label>
+            <textarea class="form-control" id="form-msg" placeholder="Let's build something beautiful together..." required></textarea>
+          </div>
+
+          <button type="submit" class="btn btn-primary" id="form-submit-btn" style="margin-top: 10px;">Send Message</button>
+        </form>
+      </div>
+    </section>
+  </main>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-brand">
+          <a href="#home" class="logo">
+            <span class="logo-icon"></span>AESTHETIC
+          </a>
+          <p>Delivering cutting-edge visual experiences and design frameworks with maximum detail and custom styling setups.</p>
+        </div>
+        
+        <div class="footer-links">
+          <h4>Navigation</h4>
+          <ul>
+            <li><a href="#home">Home</a></li>
+            <li><a href="#features">Features</a></li>
+            <li><a href="#sandbox">Sandbox</a></li>
+            <li><a href="#contact">Contact</a></li>
+          </ul>
+        </div>
+
+        <div class="footer-links">
+          <h4>Legal</h4>
+          <ul>
+            <li><a href="#">Privacy Policy</a></li>
+            <li><a href="#">Terms of Use</a></li>
+            <li><a href="#">Licensing</a></li>
+          </ul>
+        </div>
+      </div>
+
+      <div class="footer-bottom">
+        <p>&copy; 2026 AESTHETIC System. All rights reserved.</p>
+        <div class="social-links">
+          <a href="#" class="social-link" aria-label="Github link">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width: 18px; height: 18px;">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M17.25 6.75L22.5 12l-5.25 5.25m-10.5 0L1.5 12l5.25-5.25m7.5-3l-4.5 16.5" />
+            </svg>
+          </a>
+          <a href="#" class="social-link" aria-label="Twitter link">
+            <svg xmlns="http://www.w3.org/2000/svg" fill="none" viewBox="0 0 24 24" stroke-width="1.5" stroke="currentColor" style="width: 18px; height: 18px;">
+              <path stroke-linecap="round" stroke-linejoin="round" d="M8.625 12a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H8.25m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0H12m4.125 0a.375.375 0 11-.75 0 .375.375 0 01.75 0zm0 0h-.375M21 12c0 4.556-4.03 8.25-9 8.25a9.764 9.764 0 01-2.555-.337A5.972 5.972 0 015.41 20.97a5.969 5.969 0 01-.474-.065 4.48 4.48 0 00.978-2.025 4.486 4.486 0 00-.428-3.09C3.021 14.586 2.25 13.378 2.25 12c0-4.556 4.03-8.25 9-8.25s9 3.694 9 8.25z" />
+            </svg>
+          </a>
+        </div>
+      </div>
+    </div>
+  </footer>
+
+  <!-- Main JavaScript File -->
+  <script src="script.js"></script>
+</body>
+</html>
